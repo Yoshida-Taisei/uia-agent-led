@@ -1,0 +1,16 @@
+[project]
+name = "uia-led"
+version = "0.1.0"
+description = "Set the UIAPduino agent-state LED over USB HID"
+requires-python = ">=3.9"
+dependencies = ["hidapi"]
+
+[project.scripts]
+uia-led = "uia_led:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["uia_led"]

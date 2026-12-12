@@ -1,0 +1,8 @@
+host/.venv/
+host/build/
+host/*.egg-info/
+build/
+__pycache__/
+.DS_Store
+events.log
+qiita.md
